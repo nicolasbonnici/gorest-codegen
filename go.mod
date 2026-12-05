@@ -5,7 +5,7 @@ go 1.26.0
 toolchain go1.26.11
 
 require (
-	github.com/nicolasbonnici/gorest v0.8.0-rc.1
+	github.com/nicolasbonnici/gorest v0.8.0
 	golang.org/x/text v0.44.0
 )
 
