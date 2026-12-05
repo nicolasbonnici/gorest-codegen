@@ -184,7 +184,9 @@ func generateProcessorResourceFromModel(structName string, fields []StructField,
 		authMiddlewareSetup = `
 	var authMiddleware fiber.Handler
 	if authPlugin, ok := pluginRegistry.Get("auth"); ok {
-		authMiddleware = authPlugin.Handler()
+		if mw, ok := authPlugin.(plugin.Middleware); ok {
+			authMiddleware = mw.Handler()
+		}
 	}
 `
 	}
