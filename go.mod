@@ -2,7 +2,7 @@ module github.com/nicolasbonnici/gorest-codegen
 
 go 1.26.0
 
-toolchain go1.26.11
+toolchain go1.27.5
 
 require (
 	github.com/nicolasbonnici/gorest v0.8.0
